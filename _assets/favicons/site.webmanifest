@@ -3,8 +3,13 @@
   "short_name": "bigjon.dev",
   "icons": [
     {
-      "src": "/_assets/favicons/android-chrome-96x96.png",
-      "sizes": "96x96",
+      "src": "/_assets/favicons/hat-logo-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/_assets/favicons/hat-logo-512x512.png",
+      "sizes": "512x512",
       "type": "image/png"
     }
   ],
