@@ -43,8 +43,20 @@ test('tag index and per-tag pages are built, without the internal posts tag', ()
   assert.ok(!existsSync(join(site, 'tags', 'posts')), 'the posts collection tag should not get a page');
 });
 
+test('home page hero has the hat logo and the website-of-my-own lead', () => {
+  const html = page('index.html');
+  assert.ok(html.includes('My agent advised me I need a website of my own'));
+  assert.ok(html.includes('src="/_assets/images/hat.svg"'));
+  assert.ok(html.includes('technical leadership, people management'), 'resume intro should follow the hero');
+  assert.ok(existsSync(join(site, '_assets', 'images', 'hat.svg')), 'hat logo should be copied to the site');
+  assert.ok(html.includes('src="/_assets/images/headshot.png"'));
+  assert.ok(existsSync(join(site, '_assets', 'images', 'headshot.png')), 'headshot should be copied to the site');
+});
+
 test('about page is built', () => {
-  assert.ok(/<h1[^>]*>About<\/h1>/.test(page('about/index.html')));
+  const html = page('about/index.html');
+  assert.ok(/<h1[^>]*>About<\/h1>/.test(html));
+  assert.ok(html.includes('website of my own'));
 });
 
 test('atom feed has absolute post links', () => {

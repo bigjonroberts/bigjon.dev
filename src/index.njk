@@ -1,9 +1,24 @@
 ---
 layout: base.njk
 ---
-<section class="mb-10">
-  <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Hi, I'm {{ site.author }}.</h1>
-  <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">{{ site.description }}</p>
+<section class="mb-12 flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:gap-8">
+  <img src="/_assets/images/hat.svg" alt="" width="160" height="128" class="h-28 w-auto shrink-0 sm:h-32">
+  <div>
+    <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Hi, I'm {{ site.author }}.</h1>
+    <p class="mt-4 text-lg text-gray-700 dark:text-gray-300">My agent advised me I need a website of my own. So here it is.</p>
+    <p class="mt-3 text-gray-600 dark:text-gray-400">
+      <a href="/about/" class="font-medium text-primary hover:underline dark:text-primary-light">About me</a>
+      &middot;
+      <a href="/blog/" class="font-medium text-primary hover:underline dark:text-primary-light">Read the blog</a>
+    </p>
+  </div>
+</section>
+
+<section class="mb-12">
+  <h2 class="text-sm font-semibold uppercase tracking-wide text-gray-600 dark:text-gray-400">What I do</h2>
+  <img src="/_assets/images/headshot.png" alt="Jon Roberts" width="300" height="300" class="mt-4 h-32 w-32 sm:float-right sm:mb-2 sm:ml-6 sm:h-40 sm:w-40">
+  <p class="mt-4 leading-relaxed text-gray-700 dark:text-gray-300">I perform equally well in technical leadership, people management, and direct development of accounting, finance, ERP, reporting, payments, fintech and adjacent systems. I have experience building self-healing and self-correcting automated systems. At multiple companies I have driven or contributed to hitting board-level deliverables, including wildly varying and short turnaround deliverables at scrappy startups, pre-IPO deliverables, and deliverables at large companies.</p>
+  <p class="mt-4 leading-relaxed text-gray-700 dark:text-gray-300">As a leader, I create psychologically safe environments where we can honestly face challenges, make incremental improvements, and, when opportunity presents itself, make leaps forward together. I can help your teams and individuals set goals that align with and enhance your strategy, hit those goals, and feel good doing it.</p>
 </section>
 
 <section>
